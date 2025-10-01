@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920694296395",
+    "project_id": "electrichouse-b0ddb",
+    "storage_bucket": "electrichouse-b0ddb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920694296395:android:b1452314c9070e5dcae2ce",
+        "android_client_info": {
+          "package_name": "com.example.wes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT6fbbs1DrX7HCw-qR7Fu56Fm0IcZt960"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
